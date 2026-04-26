@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Rodríguez | Desarrollador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header id="menu">
+    <figure>
+      <div id="logo">GR</div>
+    </figure>
+
+    <button id="close_menu">
+      <ion-icon name="close-outline"></ion-icon>
+      <ion-icon name="menu-outline"></ion-icon>
+    </button>
+
+    <nav id="nav_menu">
+      <a href="#inicio"><p>Home</p></a>
+      <a href="#sobre-mi"><p>About me</p></a>
+      <a href="#proyectos"><p>Projects</p></a>
+      <a href="#contacto"><p>Contact</p></a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="inicio">
+        <div class="hero-wrapper">
+
+        <div class="hero-content">
+          <p class="hero-tag"> Bienvenido a mi portfolio</p>
+          <h1>Hola, soy <span class="highlight">Gabriel</span></h1>
+          <p class="hero-sub">Ingeniero de Sistemas en formación y Desarrollador de Software.</p>
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+            <a href="#contacto" class="btn-secondary">Contáctame</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <!-- Cuando tengas tu foto, pon el nombre del archivo aquí en src="" -->
+          <img src="profile.jpeg" alt="Gabriel Rodríguez" onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex';">
+          <div id="photo-placeholder">GR</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi">
+      <div class="section-inner about-wrapper">
+
+        <div class="about-text">
+          <h2 class="section-title">Sobre mí</h2>
+          <p class="about-p">Soy Gabriel Rodríguez, estudiante de <strong>Ingeniería de Sistemas</strong> en Barranquilla, Colombia. Apasionado por el desarrollo de software y la resolución de problemas a través del código.</p>
+          <p class="about-p">Actualmente me encuentro construyendo mis bases como desarrollador, trabajando con tecnologías como Python, Java y bases de datos relacionales, mientras sigo aprendiendo y creciendo cada día.</p>
+          <div class="about-info">
+            <span><ion-icon name="location-outline"></ion-icon> Barranquilla, Colombia</span>
+            <span><ion-icon name="school-outline"></ion-icon> Ingeniería de Sistemas</span>
+            <span><ion-icon name="code-slash-outline"></ion-icon> Desarrollador en formación</span>
+          </div>
+        </div>
+
+        <div class="about-skills">
+          <h3 class="skills-subtitle">Habilidades Técnicas</h3>
+          <div class="skills-grid">
+
+            <div class="skill-item">
+              <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+              <span>Python & POO</span>
+            </div>
+
+            <div class="skill-item">
+              <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+              <span>MySQL</span>
+            </div>
+
+            <div class="skill-item">
+              <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+              <span>Java</span>
+            </div>
+
+            <div class="skill-item">
+              <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+              <span>HTML & CSS</span>
+            </div>
+
+            <div class="skill-item">
+              <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+              <span>JavaScript</span>
+            </div>
+
+            <div class="skill-item">
+              <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+              <span>Arquitectura de Software</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos">
+      <div class="section-inner">
+        <h2 class="section-title">Mis Proyectos</h2>
+        <p class="section-sub">Algunas cosas que he construido</p>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="card-header">
+              <span class="card-icon">💰</span>
+              <div class="card-links">
+                <a href="#" title="Ver código">
+                  <ion-icon name="logo-github"></ion-icon>
+                </a>
+              </div>
+            </div>
+            <h3>Personal Expense Tracking System</h3>
+            <p>Console-based application that allows users to manage personal finances by registering income and expenses, tracking transactions, and calculating balances.</p>
+            <div class="card-tags">
+              <span>Python</span>
+              <span>OOP</span>
+              <span>CLI</span>
+            </div>
+          </article>
+
+          <article class="project-card project-placeholder">
+            <div class="card-header">
+              <span class="card-icon">🚀</span>
+            </div>
+            <h3>Próximamente</h3>
+            <p>Nuevos proyectos en camino...</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <div class="section-inner contact-inner">
+        <h2 class="section-title">Contáctame</h2>
+        <p class="section-sub">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+        <div class="contact-links">
+          <a href="mailto:gabovasquez179@gmail.com" class="contact-card">
+            <ion-icon name="mail-outline"></ion-icon>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">gabovasquez179@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/GabrielRodriguezVQZ" target="_blank" class="contact-card">
+            <ion-icon name="logo-github"></ion-icon>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">GabrielRodriguezVQZ</span>
+            </div>
+          </a>
+          <a href="https://discord.com/users/gabrielrodriguez081" target="_blank" class="contact-card">
+            <ion-icon name="logo-discord"></ion-icon>
+            <div>
+              <span class="contact-label">Discord</span>
+              <span class="contact-value">gabrielrodriguez081</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Gabriel Rodríguez · Hecho con 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
